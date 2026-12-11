@@ -142,4 +142,7 @@ GITHUB_URLS: list[str] = [
     "assetscdn.jable.tv",
     "z6v2p9a8.bkcdn.net",
     "akuma-trstin.mushroomtrack.com",
+    # ===== 下面追加 其他 相关域名 =====
+    "greasyfork.org",
+    "www.userscript.zone",
 ]
