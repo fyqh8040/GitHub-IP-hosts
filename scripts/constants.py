@@ -145,6 +145,7 @@ GITHUB_URLS: list[str] = [
     "hot-box-gen.mushroomtrack.com",
     "edge-hls.growcdnssedge.com",
     "galav-oxwy.mushroomtrack.com",
+    "ziugh-nomen.alonestreaming.com",
     # ===== 下面追加 其他 相关域名 =====
     "greasyfork.org",
     "www.userscript.zone",
