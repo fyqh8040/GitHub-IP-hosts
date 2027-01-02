@@ -144,6 +144,7 @@ GITHUB_URLS: list[str] = [
     "akuma-trstin.mushroomtrack.com",
     "hot-box-gen.mushroomtrack.com",
     "edge-hls.growcdnssedge.com",
+    "galav-oxwy.mushroomtrack.com",
     # ===== 下面追加 其他 相关域名 =====
     "greasyfork.org",
     "www.userscript.zone",
