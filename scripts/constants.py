@@ -129,7 +129,9 @@ GITHUB_URLS: list[str] = [
     "sehuatang.org",
     "www.sehuatang.org",
     "tu.djhdhs.us",
+    "tu.jhdnsd1.courses",
     "jo.djsnm.app",
+    "tou.sdsdn.network",
     "www.sehuatang.net",
     "sehuatang.net",
     "creative.gasipedibexide.com",
@@ -146,6 +148,7 @@ GITHUB_URLS: list[str] = [
     "edge-hls.growcdnssedge.com",
     "galav-oxwy.mushroomtrack.com",
     "ziugh-nomen.alonestreaming.com",
+    "znokas-owkmn.mushroomtrack.com",
     # ===== 下面追加 其他 相关域名 =====
     "greasyfork.org",
     "www.userscript.zone",
